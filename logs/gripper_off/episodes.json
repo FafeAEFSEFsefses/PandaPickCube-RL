@@ -1,0 +1,72 @@
+[
+  {
+    "seed": 42,
+    "reached": false,
+    "grasp": false,
+    "success": false,
+    "distance": 0.22826174769780208
+  },
+  {
+    "seed": 43,
+    "reached": false,
+    "grasp": false,
+    "success": false,
+    "distance": 0.38690854634833727
+  },
+  {
+    "seed": 44,
+    "reached": false,
+    "grasp": false,
+    "success": false,
+    "distance": 0.42474300580015784
+  },
+  {
+    "seed": 45,
+    "reached": false,
+    "grasp": false,
+    "success": false,
+    "distance": 0.37331723575876696
+  },
+  {
+    "seed": 46,
+    "reached": false,
+    "grasp": false,
+    "success": false,
+    "distance": 0.39687117726112137
+  },
+  {
+    "seed": 47,
+    "reached": false,
+    "grasp": false,
+    "success": false,
+    "distance": 0.29833779476216765
+  },
+  {
+    "seed": 48,
+    "reached": false,
+    "grasp": false,
+    "success": false,
+    "distance": 0.3632558537222485
+  },
+  {
+    "seed": 49,
+    "reached": false,
+    "grasp": false,
+    "success": false,
+    "distance": 0.43564458757971225
+  },
+  {
+    "seed": 50,
+    "reached": false,
+    "grasp": false,
+    "success": false,
+    "distance": 0.38867219208180126
+  },
+  {
+    "seed": 51,
+    "reached": false,
+    "grasp": false,
+    "success": false,
+    "distance": 0.38355630078603314
+  }
+]

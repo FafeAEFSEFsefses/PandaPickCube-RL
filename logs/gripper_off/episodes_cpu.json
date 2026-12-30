@@ -1,0 +1,82 @@
+[
+  {
+    "seed": 42,
+    "reached": false,
+    "grasp": false,
+    "success": false,
+    "distance": 0.22826175213730437,
+    "max_xy_shift_mm": 0.0
+  },
+  {
+    "seed": 43,
+    "reached": false,
+    "grasp": false,
+    "success": false,
+    "distance": 0.3869085741429127,
+    "max_xy_shift_mm": 0.0
+  },
+  {
+    "seed": 44,
+    "reached": false,
+    "grasp": false,
+    "success": false,
+    "distance": 0.4247429926436424,
+    "max_xy_shift_mm": 0.0
+  },
+  {
+    "seed": 45,
+    "reached": false,
+    "grasp": false,
+    "success": false,
+    "distance": 0.37331723683957657,
+    "max_xy_shift_mm": 0.0
+  },
+  {
+    "seed": 46,
+    "reached": false,
+    "grasp": false,
+    "success": false,
+    "distance": 0.39687118451376713,
+    "max_xy_shift_mm": 0.0
+  },
+  {
+    "seed": 47,
+    "reached": false,
+    "grasp": false,
+    "success": false,
+    "distance": 0.2983378178838286,
+    "max_xy_shift_mm": 0.0
+  },
+  {
+    "seed": 48,
+    "reached": false,
+    "grasp": false,
+    "success": false,
+    "distance": 0.36325588258359104,
+    "max_xy_shift_mm": 0.0
+  },
+  {
+    "seed": 49,
+    "reached": false,
+    "grasp": false,
+    "success": false,
+    "distance": 0.43564459221837415,
+    "max_xy_shift_mm": 0.0
+  },
+  {
+    "seed": 50,
+    "reached": false,
+    "grasp": false,
+    "success": false,
+    "distance": 0.388672224693161,
+    "max_xy_shift_mm": 0.0
+  },
+  {
+    "seed": 51,
+    "reached": false,
+    "grasp": false,
+    "success": false,
+    "distance": 0.38355629654824064,
+    "max_xy_shift_mm": 0.0
+  }
+]

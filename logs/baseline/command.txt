@@ -1,0 +1,1 @@
+python3 train.py --exp_name baseline --max_iters 1001 --num_envs 4096 --seed 1

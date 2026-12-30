@@ -1,0 +1,82 @@
+[
+  {
+    "seed": 42,
+    "reached": true,
+    "grasp": true,
+    "success": true,
+    "distance": 0.007536809359680311,
+    "max_xy_shift_mm": 46.194644222794174
+  },
+  {
+    "seed": 43,
+    "reached": true,
+    "grasp": true,
+    "success": true,
+    "distance": 0.007627893209738079,
+    "max_xy_shift_mm": 127.02916151313568
+  },
+  {
+    "seed": 44,
+    "reached": true,
+    "grasp": true,
+    "success": true,
+    "distance": 0.010604186704529481,
+    "max_xy_shift_mm": 302.77767335960715
+  },
+  {
+    "seed": 45,
+    "reached": true,
+    "grasp": true,
+    "success": false,
+    "distance": 0.0838543199720052,
+    "max_xy_shift_mm": 224.16217596814238
+  },
+  {
+    "seed": 46,
+    "reached": true,
+    "grasp": true,
+    "success": true,
+    "distance": 0.006874701219452721,
+    "max_xy_shift_mm": 282.1869276201353
+  },
+  {
+    "seed": 47,
+    "reached": true,
+    "grasp": true,
+    "success": true,
+    "distance": 0.005411937753217346,
+    "max_xy_shift_mm": 156.33784794938416
+  },
+  {
+    "seed": 48,
+    "reached": true,
+    "grasp": true,
+    "success": true,
+    "distance": 0.01151684040453838,
+    "max_xy_shift_mm": 226.1861363354961
+  },
+  {
+    "seed": 49,
+    "reached": true,
+    "grasp": true,
+    "success": false,
+    "distance": 0.05432690969583438,
+    "max_xy_shift_mm": 195.148667492219
+  },
+  {
+    "seed": 50,
+    "reached": true,
+    "grasp": true,
+    "success": true,
+    "distance": 0.014255679524630055,
+    "max_xy_shift_mm": 112.01899632656894
+  },
+  {
+    "seed": 51,
+    "reached": true,
+    "grasp": true,
+    "success": true,
+    "distance": 0.013776617343709477,
+    "max_xy_shift_mm": 238.0430779498525
+  }
+]
