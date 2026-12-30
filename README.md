@@ -1,6 +1,6 @@
-# PandaPickCube · Влияние параметров PPO на доставку куба
+# PandaPickCube  Влияние параметров PPO на доставку куба
 
-**Практика 2 · Physical AI**  
+**Практика 2  Physical AI**  
 Задача манипулятора Panda — поднять куб и переместить его к заданной цели. Проверяю, как число итераций и отдельные веса награды влияют на результат. Исходный проект — [ap-physicalai-1, ревизия 6a577ef](https://github.com/novikov-denis/ap-physicalai-1/tree/6a577efbcc34d1cff3d4ecd01142e082cfa355b3).
 
 [Таблица экспериментов](comparison.csv) · [Анализ по эпизодам](analysis.ipynb) · [Повторная проверка на CPU](cpu_comparison.csv)
